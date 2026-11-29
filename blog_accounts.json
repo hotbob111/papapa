@@ -1,29 +1,29 @@
 {
-  "update_time": "2026-11-29 10:43:54",
+  "update_time": "2026-11-29 19:09:28",
   "count": 2,
   "accounts": [
     {
-      "account": "da***@163.com",
-      "email": "datoudatou2015@163.com",
-      "fullEmail": "datoudatou2015@163.com",
-      "password": "Dz33f733McAq",
+      "account": "li***@163.com",
+      "email": "liuyiqing011116@163.com",
+      "fullEmail": "liuyiqing011116@163.com",
+      "password": "PUax9aCXYdd8",
       "region": "US",
       "regionName": "美国",
       "status": "正常",
-      "checkTime": "2026-11-29 10:13:31",
-      "crawl_time": "2026-11-29 10:43:50",
+      "checkTime": "2026-11-29 18:43:49",
+      "crawl_time": "2026-11-29 19:09:25",
       "source_page": "https://tkbaohe.com/Shadowrocket/"
     },
     {
-      "account": "ve***@163.com",
-      "email": "veu3634@163.com",
-      "fullEmail": "veu3634@163.com",
-      "password": "YssksThW1HNB",
-      "region": "US",
-      "regionName": "美国",
+      "account": "La***@outlook.com",
+      "email": "LaytonFayed44953@outlook.com",
+      "fullEmail": "LaytonFayed44953@outlook.com",
+      "password": "32zgt6sUE3",
+      "region": "JP",
+      "regionName": "日本",
       "status": "正常",
-      "checkTime": "2026-11-29 10:29:24",
-      "crawl_time": "2026-11-29 10:43:54",
+      "checkTime": "2026-11-29 17:12:22",
+      "crawl_time": "2026-11-29 19:09:28",
       "source_page": "https://ccbaohe.com/appleID/"
     }
   ]
