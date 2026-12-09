@@ -1,29 +1,29 @@
 {
-  "update_time": "2026-12-08 22:59:21",
+  "update_time": "2026-12-09 09:09:52",
   "count": 2,
   "accounts": [
     {
-      "account": "so***@fireman.net",
-      "email": "sophia556@fireman.net",
-      "fullEmail": "sophia556@fireman.net",
-      "password": "64TDASg71Zue",
+      "account": "g3***@mail.com.tr",
+      "email": "g3255@mail.com.tr",
+      "fullEmail": "g3255@mail.com.tr",
+      "password": "ff2HE7grh63c",
       "region": "US",
       "regionName": "美国",
       "status": "正常",
-      "checkTime": "未知",
-      "crawl_time": "2026-12-08 22:59:21",
+      "checkTime": "2026-12-09 06:47:18",
+      "crawl_time": "2026-12-09 09:09:52",
       "source_page": "https://ccbaohe.com/appleID/"
     },
     {
-      "account": "a1***@163.com",
-      "email": "a13916123018@163.com",
-      "fullEmail": "a13916123018@163.com",
-      "password": "q4u74PcZ9WCX",
+      "account": "qr***@163.com",
+      "email": "qrr4619@163.com",
+      "fullEmail": "qrr4619@163.com",
+      "password": "meQ6KByjxVx9",
       "region": "US",
       "regionName": "美国",
       "status": "正常",
-      "checkTime": "2026-12-08 22:33:59",
-      "crawl_time": "2026-12-08 22:59:21",
+      "checkTime": "2026-12-09 08:52:31",
+      "crawl_time": "2026-12-09 09:09:52",
       "source_page": "https://ccbaohe.com/appleID/"
     }
   ]
