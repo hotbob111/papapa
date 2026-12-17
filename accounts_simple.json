@@ -1,12 +1,7 @@
 [
   {
-    "email": "liguobin1314521@163.com",
-    "password": "PeYqTRNcrF8z",
-    "region": "US"
-  },
-  {
-    "email": "runnanlee@163.com",
-    "password": "E8yANrbC1j7M",
+    "email": "ljh59168@163.com",
+    "password": "4CCsGYwBrhDh",
     "region": "US"
   },
   {
@@ -15,8 +10,8 @@
     "region": "US"
   },
   {
-    "email": "ljh59168@163.com",
-    "password": "4CCsGYwBrhDh",
+    "email": "liguobin1314521@163.com",
+    "password": "PeYqTRNcrF8z",
     "region": "US"
   },
   {
@@ -30,8 +25,23 @@
     "region": "US"
   },
   {
+    "email": "benson987654321@163.com",
+    "password": "yDUsYdeEW7uX",
+    "region": "US"
+  },
+  {
+    "email": "hz201310@163.com",
+    "password": "EVavcbFv5xwN",
+    "region": "US"
+  },
+  {
     "email": "lgx195412@163.com",
     "password": "zwWt7BvSHNEq",
+    "region": "US"
+  },
+  {
+    "email": "dongyl0803@163.com",
+    "password": "Hju863ejREpX",
     "region": "US"
   },
   {
@@ -40,8 +50,18 @@
     "region": "US"
   },
   {
-    "email": "benson987654321@163.com",
-    "password": "56bGe6KWzMMt",
+    "email": "zhangshuhui186@163.com",
+    "password": "bt5HBw7ut2tH",
+    "region": "US"
+  },
+  {
+    "email": "zhangqi9106@163.com",
+    "password": "dZC5rHrTr6cP",
+    "region": "US"
+  },
+  {
+    "email": "jiege201509@163.com",
+    "password": "EM5mXcsryWEV",
     "region": "US"
   },
   {
@@ -50,18 +70,8 @@
     "region": "US"
   },
   {
-    "email": "hy012456@163.com",
-    "password": "Q6QBCn3UAMpe",
-    "region": "US"
-  },
-  {
-    "email": "jiege201509@163.com",
-    "password": "U8XSfYB9S1E9",
-    "region": "US"
-  },
-  {
-    "email": "xe0022@qq.com",
-    "password": "EkyFUfn5zsTU",
+    "email": "runnanlee@163.com",
+    "password": "DB3EKCgbwpsZ",
     "region": "US"
   },
   {
@@ -80,33 +90,23 @@
     "region": "US"
   },
   {
-    "email": "husandra@163.com",
-    "password": "MRuP8csv2kGp",
-    "region": "US"
-  },
-  {
-    "email": "zhangshuhui186@163.com",
-    "password": "bt5HBw7ut2tH",
-    "region": "US"
-  },
-  {
-    "email": "hz201310@163.com",
-    "password": "EVavcbFv5xwN",
-    "region": "US"
-  },
-  {
-    "email": "zhangqi9106@163.com",
-    "password": "dZC5rHrTr6cP",
-    "region": "US"
-  },
-  {
-    "email": "dongyl0803@163.com",
-    "password": "Hju863ejREpX",
+    "email": "xe0022@qq.com",
+    "password": "mG5m4PMxwHCj",
     "region": "US"
   },
   {
     "email": "jiangyongshen123@163.com",
     "password": "TJnqEBWNd2BN",
+    "region": "US"
+  },
+  {
+    "email": "husandra@163.com",
+    "password": "HkmkHS8eEaxb",
+    "region": "US"
+  },
+  {
+    "email": "hy012456@163.com",
+    "password": "Q6QBCn3UAMpe",
     "region": "US"
   }
 ]
