@@ -1,29 +1,29 @@
 {
-  "update_time": "2026-12-20 00:10:07",
+  "update_time": "2026-12-20 03:59:07",
   "count": 2,
   "accounts": [
     {
-      "account": "hy***@163.com",
-      "email": "hy012456@163.com",
-      "fullEmail": "hy012456@163.com",
-      "password": "Y8deyTAtQADP",
+      "account": "33***@qq.com",
+      "email": "3345962633@qq.com",
+      "fullEmail": "3345962633@qq.com",
+      "password": "JdPPqcW6dcgV",
       "region": "US",
       "regionName": "美国",
       "status": "正常",
-      "checkTime": "2026-12-19 23:44:52",
-      "crawl_time": "2026-12-20 00:10:03",
+      "checkTime": "2026-12-20 03:24:30",
+      "crawl_time": "2026-12-20 03:59:03",
       "source_page": "https://tkbaohe.com/Shadowrocket/"
     },
     {
-      "account": "13***@163.com",
-      "email": "13928407810@163.com",
-      "fullEmail": "13928407810@163.com",
-      "password": "f8pyerTFQHMC",
-      "region": "US",
-      "regionName": "美国",
+      "account": "lj***@163.com",
+      "email": "ljh59168@163.com",
+      "fullEmail": "ljh59168@163.com",
+      "password": "ycHq1eYYKRSb",
+      "region": "GB",
+      "regionName": "英国",
       "status": "正常",
-      "checkTime": "2026-12-19 23:40:59",
-      "crawl_time": "2026-12-20 00:10:03",
+      "checkTime": "2026-12-20 03:28:24",
+      "crawl_time": "2026-12-20 03:59:03",
       "source_page": "https://tkbaohe.com/Shadowrocket/"
     }
   ]
