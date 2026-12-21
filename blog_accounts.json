@@ -1,5 +1,5 @@
 {
-  "update_time": "2026-12-21 14:34:26",
+  "update_time": "2026-12-22 00:23:53",
   "count": 2,
   "accounts": [
     {
@@ -10,21 +10,21 @@
       "region": "HK",
       "regionName": "香港",
       "status": "正常",
-      "checkTime": "2026-12-21 14:34:23",
-      "crawl_time": "2026-12-21 14:34:23",
+      "checkTime": "2026-12-22 00:23:49",
+      "crawl_time": "2026-12-22 00:23:49",
       "source_page": "https://tkbaohe.com/Shadowrocket/"
     },
     {
-      "account": "15***@163.com",
-      "email": "15059804508@163.com",
-      "fullEmail": "15059804508@163.com",
-      "password": "uNs5NdJ29cdV",
-      "region": "US",
-      "regionName": "美国",
+      "account": "ji***@163.com",
+      "email": "jiege201509@163.com",
+      "fullEmail": "jiege201509@163.com",
+      "password": "6GU3zJ8KeagF",
+      "region": "GB",
+      "regionName": "英国",
       "status": "正常",
-      "checkTime": "2026-12-21 14:26:49",
-      "crawl_time": "2026-12-21 14:34:26",
-      "source_page": "https://ccbaohe.com/appleID/"
+      "checkTime": "2026-12-21 23:59:44",
+      "crawl_time": "2026-12-22 00:23:49",
+      "source_page": "https://tkbaohe.com/Shadowrocket/"
     }
   ]
 }
