@@ -1,29 +1,29 @@
 {
-  "update_time": "2026-12-21 05:59:21",
+  "update_time": "2026-12-21 08:54:29",
   "count": 2,
   "accounts": [
     {
-      "account": "Jo***@outlook.com",
-      "email": "JoelWoodrqu@outlook.com",
-      "fullEmail": "JoelWoodrqu@outlook.com",
-      "password": "Pt667742",
-      "region": "KR",
-      "regionName": "韩国",
-      "status": "正常",
-      "checkTime": "2026-12-21 05:59:18",
-      "crawl_time": "2026-12-21 05:59:18",
-      "source_page": "https://tkbaohe.com/Shadowrocket/"
-    },
-    {
-      "account": "50***@qq.com",
-      "email": "50484181@qq.com",
-      "fullEmail": "50484181@qq.com",
-      "password": "Np8aU43DqkVq",
+      "account": "ca***@virgilio.it",
+      "email": "carraro_marco@virgilio.it",
+      "fullEmail": "carraro_marco@virgilio.it",
+      "password": "erD8RrNnD3Pv",
       "region": "US",
       "regionName": "美国",
       "status": "正常",
-      "checkTime": "2026-12-21 05:29:14",
-      "crawl_time": "2026-12-21 05:59:18",
+      "checkTime": "2026-12-21 08:54:25",
+      "crawl_time": "2026-12-21 08:54:25",
+      "source_page": "https://tkbaohe.com/Shadowrocket/"
+    },
+    {
+      "account": "pl***@163.com",
+      "email": "plhuihui@163.com",
+      "fullEmail": "plhuihui@163.com",
+      "password": "3mgQRv1RfHUN",
+      "region": "GB",
+      "regionName": "英国",
+      "status": "正常",
+      "checkTime": "2026-12-21 08:27:59",
+      "crawl_time": "2026-12-21 08:54:25",
       "source_page": "https://tkbaohe.com/Shadowrocket/"
     }
   ]
