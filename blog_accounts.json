@@ -1,29 +1,29 @@
 {
-  "update_time": "2026-12-25 10:49:52",
+  "update_time": "2026-12-25 17:38:38",
   "count": 2,
   "accounts": [
     {
-      "account": "ly***@163.com",
-      "email": "lyong2016@163.com",
-      "fullEmail": "lyong2016@163.com",
-      "password": "5msfJCABDuww",
+      "account": "ch***@163.com",
+      "email": "chenpeng668@163.com",
+      "fullEmail": "chenpeng668@163.com",
+      "password": "hW2dCnpJYn9X",
       "region": "US",
       "regionName": "美国",
       "status": "正常",
-      "checkTime": "2026-12-25 10:27:52",
-      "crawl_time": "2026-12-25 10:49:48",
+      "checkTime": "2026-12-25 17:38:34",
+      "crawl_time": "2026-12-25 17:38:34",
       "source_page": "https://tkbaohe.com/Shadowrocket/"
     },
     {
-      "account": "yf***@163.com",
-      "email": "yf90112@163.com",
-      "fullEmail": "yf90112@163.com",
-      "password": "hMstxHu3Rv99",
+      "account": "hy***@163.com",
+      "email": "hy012456@163.com",
+      "fullEmail": "hy012456@163.com",
+      "password": "T7v6ybDYC8Jy",
       "region": "US",
       "regionName": "美国",
       "status": "正常",
-      "checkTime": "2026-12-25 10:49:48",
-      "crawl_time": "2026-12-25 10:49:48",
+      "checkTime": "2026-12-25 17:38:34",
+      "crawl_time": "2026-12-25 17:38:34",
       "source_page": "https://tkbaohe.com/Shadowrocket/"
     }
   ]
