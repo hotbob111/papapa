@@ -1,29 +1,29 @@
 {
-  "update_time": "2026-12-28 01:09:42",
+  "update_time": "2026-12-28 05:38:33",
   "count": 2,
   "accounts": [
     {
-      "account": "13***@163.com",
-      "email": "13757652708@163.com",
-      "fullEmail": "13757652708@163.com",
-      "password": "g6gUQyMjk8yk",
+      "account": "qr***@163.com",
+      "email": "qrr4619@163.com",
+      "fullEmail": "qrr4619@163.com",
+      "password": "1NjfbWwy81dT",
       "region": "US",
       "regionName": "美国",
       "status": "正常",
-      "checkTime": "2026-12-27 23:27:42",
-      "crawl_time": "2026-12-28 01:09:42",
+      "checkTime": "2026-12-28 05:19:35",
+      "crawl_time": "2026-12-28 05:38:33",
       "source_page": "https://ccbaohe.com/appleID/"
     },
     {
-      "account": "sh***@163.com",
-      "email": "shanghaikuaiqian@163.com",
-      "fullEmail": "shanghaikuaiqian@163.com",
-      "password": "GpgVB9Kawh4N",
+      "account": "ly***@163.com",
+      "email": "lyong2016@163.com",
+      "fullEmail": "lyong2016@163.com",
+      "password": "dwsaGV4DNvbm",
       "region": "US",
       "regionName": "美国",
       "status": "正常",
-      "checkTime": "2026-12-28 01:09:37",
-      "crawl_time": "2026-12-28 01:09:37",
+      "checkTime": "2026-12-28 05:11:13",
+      "crawl_time": "2026-12-28 05:38:29",
       "source_page": "https://tkbaohe.com/Shadowrocket/"
     }
   ]
